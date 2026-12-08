@@ -127,8 +127,8 @@ const path = require('path');
 const fs = require('fs');
 
 const STAMP_PATH = path.join(__dirname, '../../frontend/assets/images/sam-stamp.jpg');
-const BUSINESS_PHONE = '07473 958802';
-const BUSINESS_WHATSAPP = 'https://wa.me/447473958802';
+const BUSINESS_PHONE = '+44 7537 156267';
+const BUSINESS_WHATSAPP = 'https://wa.me/447537156267';
 
 function buildCustomerHtml(booking, reference, hasStamp) {
   const firstName = booking.fullName.split(' ')[0];

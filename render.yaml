@@ -23,8 +23,8 @@ services:
       - key: INSTRUCTOR_NAME
         value: "Sam"
       - key: PHONE_NUMBER
-        value: "+44 7473 958802"
+        value: "+44 7537 156267"
       - key: WHATSAPP_NUMBER
-        value: "447473958802"
+        value: "447537156267"
       - key: EMAIL
         value: "contact@samsdrivingschool.co.uk"

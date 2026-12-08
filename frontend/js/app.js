@@ -559,10 +559,10 @@ function initBookingForm() {
         });
         if (data.simulated) console.warn('[Booking] Gmail is not configured yet — the booking was logged in the server console instead of emailed.');
       } else {
-        statusEl.textContent = data.message || 'Something went wrong. Please try again, or call / WhatsApp +1 (347) 369-4736.';
+        statusEl.textContent = data.message || 'Something went wrong. Please try again, or call / WhatsApp +44 7537 156267.';
       }
     } catch (err) {
-      statusEl.textContent = 'We could not reach the server. Please check your connection, or call / WhatsApp +1 (347) 369-4736.';
+      statusEl.textContent = 'We could not reach the server. Please check your connection, or call / WhatsApp +44 7537 156267.';
     } finally {
       submitBtn.disabled = false;
       submitBtn.innerHTML = 'Send booking request <span>&rarr;</span>';

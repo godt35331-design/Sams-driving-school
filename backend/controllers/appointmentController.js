@@ -67,7 +67,7 @@ exports.createAppointment = async (req, res) => {
     console.error('[Appointments] Gmail not configured in production — booking could not be emailed.');
     return res.status(503).json({
       success: false,
-      message: 'Online booking is temporarily unavailable. Please call or WhatsApp us on 07473 958802.'
+      message: 'Online booking is temporarily unavailable. Please call or WhatsApp us on +44 7537 156267.'
     });
   }
 
@@ -85,7 +85,7 @@ exports.createAppointment = async (req, res) => {
     console.error('[Appointments] Failed to send booking email:', err.message);
     return res.status(502).json({
       success: false,
-      message: 'We could not send your request right now. Please try again, or call / WhatsApp us on 07473 958802.'
+      message: 'We could not send your request right now. Please try again, or call / WhatsApp us on +44 7537 156267.'
     });
   }
 };

@@ -63,7 +63,7 @@ module.exports = {
   appointmentLimiter: createRateLimiter({
     windowMs: 60 * 60 * 1000,
     max: 8,
-    message: 'You have sent several booking requests already. Please call or WhatsApp us on 07473 958802.'
+    message: 'You have sent several booking requests already. Please call or WhatsApp us on +44 7537 156267.'
   }),
 
   // General API rate limiter: Max 500 requests per 15 minutes per IP
